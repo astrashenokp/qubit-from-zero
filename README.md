@@ -6,5 +6,5 @@ The qubit state is stored as two complex amplitudes (alpha, beta). The simulator
 
 ## Status
 - [x] `probabilities(state)`
-- [ ] Hadamard gate
+- [x] Hadamard gate
 - [ ] Tests for two states: (1/√2, 1/√2) → always 0, (1/√2, −1/√2) → always 1
