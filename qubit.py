@@ -10,6 +10,17 @@ def hadamard(state):
   B = (a-b) / 2**0.5
   return A, B
 
-s = 1 / 2**0.5
-state_a = (s, s)
-print(probabilities(hadamard(state_a)))
+def test_state_a():
+  s = 1 / 2**0.5
+  p0, p1 = probabilities(hadamard((s, s)))
+  assert abs(p0 - 1.0) < 1e-9
+  assert abs(p1 - 0.0) < 1e-9
+
+def test_state_b():
+  s = 1 / 2**0.5
+  p0, p1 = probabilities(hadamard((s, -s)))
+  assert abs(p0 - 0.0) < 1e-9
+  assert abs(p1 - 1.0) < 1e-9
+
+test_state_a()
+test_state_b()
