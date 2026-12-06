@@ -1,2 +1,2 @@
 # qubit-from-zero
-First project in quantium area. 
+First project in quantum area. 
